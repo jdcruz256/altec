@@ -32,8 +32,8 @@ Data are saved in the `ALTEC` folder inside your home folder (`altec_appliances.
 
 ## Group
 
-- [Member name]
-- [Member name]
-- [Member name]
+- Cabatbat, Geo T.
+- Cruz, Joseph Daniel M.
+- Saputalo, Sandranika B.
 
-Course: CIT 10333P. Instructor: [name].
+Course: CIT 10333P. Instructor: Mr Maxil S. Urocay.
